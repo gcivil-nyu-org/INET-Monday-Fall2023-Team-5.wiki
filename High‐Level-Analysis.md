@@ -8,3 +8,53 @@ Our user base consists of a single user persona:  NYU students that are open to 
 
 ## Admin
 Administrators have the task of reviewing reports.  They can take the appropriate action on users that are deemed inappropriate or offensive such as removing users or suspending their account. 
+
+# Epics
+## Account creation and profile management - User
+* As a user, I want to be able to create an account by providing an NYU email, username, and password.
+* As a user, I want to be able to login securely with authentication through NYU student credentials(SSO).
+* As a user, I want to be able to upload pictures to create a visual profile.
+* As a user, I want to be able to add a description with tags to provide more information about themselves.
+* As a user, I want to be able to select their preferred pronouns to be displayed on their profile.
+* As a user, I want to be able to specify their dating preferences
+* As a user, I want to be able to indicate their sexual preference to help filter potential matches.
+* As a user, I want to be able to have the ability to update their information at any time.
+
+## Browse profiles - User
+* As a user, I want to browse through a list of eligible profiles so that unwanted users won’t be displayed
+* As a user, I want to click on a user profile and view it in more detail to help determine if I am interested in this particular user.
+* As a user, I want to be able to filter the list of profiles based on certain criteria so I can focus on finding someone that fits my preferences.
+
+## Match with other users - User
+* As a user, I want to click a like icon on user’s profiles that I am interested in so that I have a possibility of connecting with that particular user.
+* As a user, I want to be matched with other users that I like so we can form a connection
+
+## Play the Role-playing game with matched users - User
+* As a first-time user, I want a tutorial to understand the game mechanics so that I can make informed choices during the game.
+* As an experienced user, I want to disable the tutorial as I no longer need it to play. 
+* As a user, I want to select the options that make up my character’s profile, including qualities, interests, emoji and dislikes.
+* As a user I want to be able to clearly read the game state, what turn we are in, how many turns we have to go and any actions I must complete to move forward. 
+* As a user I want to be able to visualize the moon stage we are currently in.
+* As a user I want to select the themes that unlock new words for this turn.  
+* As a user I want to reply with my answer to the question prompt for the turn. 
+* As a user I want to be able to provide a response to my mystery partner’s answer by including my reaction emoji. 
+
+## Chat with partner after finishing the game - User
+* As a user who has completed the roleplaying game, I want to transition to a minimalist chat window where I can continue my conversations.
+* As a user who feels knowing more about the match person, I want to chat without the limit of words so that we can date in person.
+* As a user I want to have access to the history of my chatting box so that I can remind myself about my partner’s birthday.
+* As a user who starts to use the chat box for a few days, I want review the history of the roleplay game and my partner’s moon emojis so that I can ask for meanings.
+
+## Feedback and report - User
+* As a user, after concluding a game and chat, I want to be able to provide feedback or report a user for inappropriate behavior to ensure the platform remains a safe space for everyone.
+* As a user, I want to rate my match experience, indicating whether it was positive, neutral, or negative to help improve the platform's matching algorithm.
+* As a user who had a negative experience, I want to detail the reason for my discomfort, be it inappropriate comments, spamming, or any other concerns.
+* As a user, I want to be assured that my feedback will be confidential and handled with discretion, ensuring that any concerns I raise will not lead to any retaliatory actions by the reported party.
+* As a user, I want to know that reported users are reviewed and appropriate actions are taken, promoting a trustful and respectful environment.
+
+## Review feedback and reports - Admin
+## User management - Admin
+
+
+
+
