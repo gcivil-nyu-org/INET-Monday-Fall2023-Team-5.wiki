@@ -53,8 +53,10 @@ Administrators have the task of reviewing reports.  They can take the appropriat
 * As a user, I want to know that reported users are reviewed and appropriate actions are taken, promoting a trustful and respectful environment.
 
 ## Review feedback and reports - Admin
-## User management - Admin
+* As an administrator, I want to receive/review feedback/reports from users.
 
+## User management - Admin
+* As an administrator, I want to reprimand/delete users from the platform based on the reports.
 
 
 
