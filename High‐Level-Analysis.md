@@ -21,7 +21,6 @@ Users can sign up using their NYU email, set up a detailed profile with pictures
 * As a user, I want to be able to add a description with tags to provide more information about themselves.
 * As a user, I want to be able to select their preferred pronouns to be displayed on their profile.
 * As a user, I want to be able to specify their dating preferences
-* As a user, I want to be able to indicate their sexual preference to help filter potential matches.
 * As a user, I want to be able to have the ability to update their information at any time.
 
 ## Browse profiles - User
