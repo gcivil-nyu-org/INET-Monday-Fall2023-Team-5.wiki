@@ -16,12 +16,14 @@ Users can sign up using their NYU email, set up a detailed profile with pictures
 
 
 * As a user, I want to be able to create an account by providing an NYU email, username, and password.
-* As a user, I want to be able to login securely with authentication through NYU student credentials(SSO).
+* s a user, I want to be able to login securely with authentication through NYU student credentials(SSO), so that I know that I have securely log into the system and there is little risk for impersonation.
 * As a user, I want to be able to upload pictures to create a visual profile.
-* As a user, I want to be able to add a description with tags to provide more information about themselves.
-* As a user, I want to be able to select their preferred pronouns to be displayed on their profile.
-* As a user, I want to be able to specify their dating preferences
-* As a user, I want to be able to have the ability to update their information at any time.
+* As a user, I want to be able to add a description with tags to provide more information about myself so that prospective partners can learn a little more about my personality
+* As a user, I want to be able to select my preferred pronouns to be displayed on my profile so that people can refer to me correctly.
+* As a user, I want to be able to specify my dating preferences so that I'm correctly assigned with the appropriate dating pool.
+* As a user, I want to be able to update my information at any time so that it is kept up to date with my current preferences/descriptors.
+
+
 
 ## Browse profiles - User
 
