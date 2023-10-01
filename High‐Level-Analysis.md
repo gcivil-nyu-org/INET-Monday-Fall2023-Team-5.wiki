@@ -15,7 +15,7 @@ Administrators have the task of reviewing reports.  They can take the appropriat
 Users can sign up using their NYU email, set up a detailed profile with pictures, description, pronouns, dating and sexual preferences, and have the flexibility to update their profile anytime.
 
 
-* As a user, I want to be able to create an account by providing an NYU email, username, and password.
+* As a user, I want to be able to create an account by providing an NYU email, username, and password so that I can log into the software.
 * s a user, I want to be able to login securely with authentication through NYU student credentials(SSO), so that I know that I have securely log into the system and there is little risk for impersonation.
 * As a user, I want to be able to upload pictures to create a visual profile.
 * As a user, I want to be able to add a description with tags to provide more information about myself so that prospective partners can learn a little more about my personality
