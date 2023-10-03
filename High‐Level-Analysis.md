@@ -1,6 +1,8 @@
 # High-Level Context Diagram
 
-<img width="653" alt="ContextDiagram" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/90568586/52097b94-a176-4dbd-9b29-5ffb7bf6a65d">
+
+![image](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/60650773/8f78ed34-847f-4e0c-b61a-5bdd7c7d0e07)
+
 
 # Users
 ## User 
