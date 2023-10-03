@@ -1,7 +1,6 @@
 # High-Level Context Diagram
 
-![ConextDiagram](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/90568586/516587c6-ee20-4fc9-b908-41c86bf8dd65)
-
+<img width="653" alt="ContextDiagram" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/90568586/52097b94-a176-4dbd-9b29-5ffb7bf6a65d">
 
 # Users
 ## User 
@@ -17,7 +16,7 @@ Users can sign up using their NYU email, set up a detailed profile with pictures
 
 
 * As a user, I want to be able to create an account by providing an NYU email, username, and password so that I can log into the software.
-* s a user, I want to be able to login securely with authentication through NYU student credentials(SSO), so that I know that I have securely log into the system and there is little risk for impersonation.
+* As a user, I want to be able to login securely with authentication through NYU student credentials(SSO), so that I know that I have securely log into the system and there is little risk for impersonation.
 * As a user, I want to be able to upload pictures to create a visual profile.
 * As a user, I want to be able to add a description with tags to provide more information about myself so that prospective partners can learn a little more about my personality
 * As a user, I want to be able to select my preferred pronouns to be displayed on my profile so that people can refer to me correctly.
