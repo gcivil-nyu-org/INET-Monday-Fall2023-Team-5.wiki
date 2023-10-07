@@ -1,5 +1,3 @@
-# **High Level Design**
-
 ## Account creation and profile management - User
 
 ## Browse profiles - User
