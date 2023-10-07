@@ -2,7 +2,7 @@
 
 ## Browse profiles - User
 
-![Sequence diagram (1)](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/74956197/4324c24b-a46d-4da0-88e5-4e98b28c3873)
+![Browse_Profile](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/90568586/f36752a3-e4cd-449e-9f1a-d6d842f5c4ea)
 
 
 ## Match with other users - User
