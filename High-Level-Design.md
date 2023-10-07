@@ -14,7 +14,8 @@
 ![Sequence diagram of matching](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/74956197/7de17c68-1f21-47bf-af2d-331145722061)
 
 ## Play the Role-playing game with matched users - User
-![Sequence diagram of over the moon](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/74956197/75d8f6a4-343c-43de-a55d-0b354be77502)
+
+![rLJ1ZfHG4Bpp5PKvw6Lcak5azc3MHACc6pMxyGDwe1bU0g-nNpDc_ruUP6RU6d1M3qPlFAZgwYeAReEHMjyscJbh61_SeTxSyP4RlAUMyT4RAnNcn6SP5IQArTV0YjqA510lTq_kv-VxUTQHcYjSHzwmkeohgE28kfooaeps57Y2uUrqd52dGvQDQjYylX1ly13tns5WPUUxs0oO4-q6zspg1aieQefUMD6fLAvX1BQ- (1)](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/83557600/eba0d11f-c5a4-4159-b533-e19bcba9b68d)
 
 ## Chat with partner after finishing the game - User
 
