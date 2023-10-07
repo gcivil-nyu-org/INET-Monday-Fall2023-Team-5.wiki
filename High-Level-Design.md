@@ -1,3 +1,5 @@
+## Account/Profile Creation
+
 ## Login
 
 ![Login](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/90568586/744222af-f19c-408a-afa2-a36c72f16462)
@@ -31,3 +33,4 @@
 
 ## User management - Admin
 
+![CreateAcctProfile](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/90568586/03a21599-ea92-448a-9610-ee6082211f00)
