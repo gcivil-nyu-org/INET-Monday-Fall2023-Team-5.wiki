@@ -5,8 +5,8 @@
 
 ## Browse profiles - User
 
-![Browse_Profile](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/90568586/f36752a3-e4cd-449e-9f1a-d6d842f5c4ea)
 
+![BrowseProfiles](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/90568586/029b86be-4f52-46ba-9f2d-0e762cb8100d)
 
 ## Match with other users - User
 
@@ -30,3 +30,4 @@
 
 
 ## User management - Admin
+
