@@ -19,7 +19,7 @@
 
 ## Match with other users - User
 
-![MatchUsers](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/90568586/6637321a-4bc2-465b-a49c-347f7f0a6111)
+![MatchUsers](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/90568586/d20940ae-b25b-460b-b13a-cb9644a41e49)
 
 ## Play the Role-playing game with matched users - User
 
