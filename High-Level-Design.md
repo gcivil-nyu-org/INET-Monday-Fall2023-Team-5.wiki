@@ -17,7 +17,7 @@
 
 ## Edit Profile -- User
 
-![Sequence diagram](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/74956197/3fb646e6-549c-4b5e-a698-3634a6d24d2e)
+![Edit_Profile](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/90568586/c752d9aa-189a-416c-abed-52aba8f4939d)
 
 
 ## Feedback and report - User
