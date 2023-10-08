@@ -12,7 +12,7 @@
 
 ![BrowseProfiles](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/90568586/029b86be-4f52-46ba-9f2d-0e762cb8100d)
 
-## Edit Profile -- User
+## Edit Profile - User
 
 
 ![EditProfile](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/90568586/e9b4fbe1-f820-4427-9245-4bb6254ce625)
