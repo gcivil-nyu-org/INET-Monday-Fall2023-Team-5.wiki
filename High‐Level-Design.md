@@ -27,11 +27,10 @@
 
 
 
-## Feedback and report - User
+## Feedback and reports - User/Admin
+
+![FeedbackReports](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-5/assets/90568586/5498b778-0961-451e-b8fd-2666000b00cf)
 
 
-## Review feedback and reports - Admin
 
-
-## User management - Admin
 
