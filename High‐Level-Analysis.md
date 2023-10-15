@@ -31,9 +31,9 @@ Users can sign up using their NYU email, set up a detailed profile with pictures
 Users can explore profiles of potential matches, view detailed information, and filter profiles based on their preferences to streamline their search for a potential match.
 
 
-* As a user, I want to browse through a list of eligible profiles so that unwanted users won’t be displayed
+* As a user, I want to browse through a list of eligible profiles so that I can find potential matches. 
 * As a user, I want to click on a user profile and view it in more detail to help determine if I am interested in this particular user.
-* As a user, I want to be able to filter the list of profiles based on certain criteria so I can focus on finding someone that fits my preferences.
+* As a user, I want to be able to have a filtered list of profiles based on my dating preferences so I can focus on finding someone that I could potentially date.
 
 ## Match with other users - User
 
