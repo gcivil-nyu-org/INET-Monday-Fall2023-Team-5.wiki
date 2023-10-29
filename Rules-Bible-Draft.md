@@ -1,1 +1,1 @@
-[Rules Bible Draft](https://docs.google.com/document/d/1_rDPH9nIPBbpxJkNkrQ8UPlEQGA8yPS7YsfWtQ7i0TI/edit?usp=sharing)
+[Rules Bible Draft](https://docs.google.com/document/d/1_rDPH9nIPBbpxJkNkrQ8UPlEQGA8yPS7YsfWtQ7i0TI/edit?usp=sharing) on Google Docs.
